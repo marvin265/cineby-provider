@@ -1,0 +1,19 @@
+{
+  "name": "Cineby Provider",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "cineby",
+      "name": "Cineby",
+      "description": "Cineby streaming provider",
+      "version": "1.0.0",
+      "author": "Your Name",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/cineby.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "logo": "https://www.cineby.gd/favicon.ico",
+      "contentLanguage": ["en"]
+    }
+  ]
+}
